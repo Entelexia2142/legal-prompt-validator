@@ -68,14 +68,14 @@ legal-prompt-validator/
 
 │   └── README.md                          # Описание библиотеки промптов
 
-── templates/
+|   ├── templates/
 │   ├── checklists.md                      # Рабочие чек-листы
 │   ├── anonymization_checklist.md         # Чек-лист анонимизации перед публикацией
 │   ├── gpk_templates.md                   # 18 форм по ГПК РФ (с привязкой к статьям)
 │   ├── kas_templates.md                   # 18 форм по КАС РФ
 │   └── upk_templates.md                   # 17 форм по УПК РФ
-└── guides/
-    └── step_by_step_guide.md              # Универсальная инструкция для физлица: выбор процесса → промпт → шаблон → действия по этапам
+|   └── guides/
+step_by_step_guide.md              # Универсальная инструкция для физлица: выбор процесса → промпт → шаблон → действия по этапам
 
 ```
 
